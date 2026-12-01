@@ -15,7 +15,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.sercan.pandinyo"
+      "bundleIdentifier": "com.pandinyo.app"
     },
     "android": {
       "package": "com.sercan.pandinyo",

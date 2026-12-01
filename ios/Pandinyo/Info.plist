@@ -28,7 +28,7 @@
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>pandinyo</string>
-				<string>com.sercan.pandinyo</string>
+				<string>com.pandinyo.app</string>
 			</array>
 		</dict>
 	</array>

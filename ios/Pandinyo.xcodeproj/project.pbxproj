@@ -25,7 +25,7 @@
 		B522BB8A36A8AC9AA1DF8645 /* Pods-Pandinyo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Pandinyo.release.xcconfig"; path = "Target Support Files/Pods-Pandinyo/Pods-Pandinyo.release.xcconfig"; sourceTree = "<group>"; };
 		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
 		C5971C250EF82A749B8E3B13 /* Pods-Pandinyo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Pandinyo.debug.xcconfig"; path = "Target Support Files/Pods-Pandinyo/Pods-Pandinyo.debug.xcconfig"; sourceTree = "<group>"; };
-		D5E332B1487B2BE80B5D4114 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Pandinyo/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D5E332B1487B2BE80B5D4114 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Pandinyo/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		E63F62EB2D40B6CC2AEAFC86 /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-Pandinyo/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		F11748412D0307B40044C1D9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Pandinyo/AppDelegate.swift; sourceTree = "<group>"; };
@@ -128,7 +128,6 @@
 				C5971C250EF82A749B8E3B13 /* Pods-Pandinyo.debug.xcconfig */,
 				B522BB8A36A8AC9AA1DF8645 /* Pods-Pandinyo.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -360,7 +359,7 @@
 				CODE_SIGN_ENTITLEMENTS = Pandinyo/Pandinyo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 83XR24744N;
+				DEVELOPMENT_TEAM = 9QG3DQVM57;
 				ENABLE_BITCODE = NO;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
@@ -380,7 +379,7 @@
 					"-lc++",
 				);
 				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_DEBUG";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sercan.pandinyo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pandinyo.app;
 				PRODUCT_NAME = Pandinyo;
 				SWIFT_OBJC_BRIDGING_HEADER = "Pandinyo/Pandinyo-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -399,7 +398,7 @@
 				CODE_SIGN_ENTITLEMENTS = Pandinyo/Pandinyo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 83XR24744N;
+				DEVELOPMENT_TEAM = 9QG3DQVM57;
 				INFOPLIST_FILE = Pandinyo/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -414,7 +413,7 @@
 					"-lc++",
 				);
 				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_RELEASE";
-				PRODUCT_BUNDLE_IDENTIFIER = com.sercan.pandinyo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pandinyo.app;
 				PRODUCT_NAME = Pandinyo;
 				SWIFT_OBJC_BRIDGING_HEADER = "Pandinyo/Pandinyo-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;

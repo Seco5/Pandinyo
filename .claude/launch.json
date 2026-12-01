@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "pandinyo-web", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "/Users/sercan/Documents/Pandinyo-Web", "run", "dev"], "port": 3000 }
+  ]
+}
